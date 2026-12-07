@@ -1,0 +1,6 @@
+data/reviews.csv
+__pycache__/
+.pytest_cache/
+.env
+VIDEO_GUIDE.md
+INTERVIEW_PREPARATION.md
